@@ -1,6 +1,6 @@
 # Power BI Dashboard — Spec
 
-Three pages. Snowflake import mode.
+Two pages. Snowflake import mode.
 
 ## Connection
 
